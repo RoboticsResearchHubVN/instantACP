@@ -1,0 +1,123 @@
+{
+ "ckpt": "logs/stage3_core_s1/last.pt",
+ "interface": "planner",
+ "eta_obs": 1.0,
+ "term_window": 2.0,
+ "norm_return": 0.6984,
+ "n_failed": 0,
+ "failed": [],
+ "per_folder": {
+  "motions-high-climb-76": {
+   "norm_return": 0.6946,
+   "fail_rate": 0.0
+  },
+  "motions-high-step": {
+   "norm_return": 0.654,
+   "fail_rate": 0.0
+  },
+  "motions-locomotion": {
+   "norm_return": 0.6454,
+   "fail_rate": 0.0
+  },
+  "motions-low-climb-76": {
+   "norm_return": 0.8085,
+   "fail_rate": 0.0
+  },
+  "motions-low-step": {
+   "norm_return": 0.7647,
+   "fail_rate": 0.0
+  }
+ },
+ "contacts": {
+  "left_foot": {
+   "precision": 0.775,
+   "recall": 0.947,
+   "label_frames": 122612,
+   "touch_frames": 149863,
+   "placement_err": 0.145,
+   "placement_median": 0.038,
+   "placement_within_0.1": 0.79,
+   "onsets": 2662
+  },
+  "right_foot": {
+   "precision": 0.773,
+   "recall": 0.967,
+   "label_frames": 121938,
+   "touch_frames": 152442,
+   "placement_err": 0.115,
+   "placement_median": 0.035,
+   "placement_within_0.1": 0.837,
+   "onsets": 2486
+  },
+  "left_knee": {
+   "precision": 0.701,
+   "recall": 0.821,
+   "label_frames": 3875,
+   "touch_frames": 4538,
+   "placement_err": 0.08,
+   "placement_median": 0.061,
+   "placement_within_0.1": 0.674,
+   "onsets": 135
+  },
+  "right_knee": {
+   "precision": 0.585,
+   "recall": 0.838,
+   "label_frames": 2745,
+   "touch_frames": 3936,
+   "placement_err": 0.08,
+   "placement_median": 0.056,
+   "placement_within_0.1": 0.783,
+   "onsets": 115
+  },
+  "left_hand": {
+   "precision": 0.934,
+   "recall": 0.864,
+   "label_frames": 7619,
+   "touch_frames": 7046,
+   "placement_err": 0.031,
+   "placement_median": 0.022,
+   "placement_within_0.1": 0.979,
+   "onsets": 146
+  },
+  "right_hand": {
+   "precision": 0.952,
+   "recall": 0.835,
+   "label_frames": 9214,
+   "touch_frames": 8080,
+   "placement_err": 0.042,
+   "placement_median": 0.046,
+   "placement_within_0.1": 1.0,
+   "onsets": 175
+  },
+  "left_elbow": {
+   "precision": null,
+   "recall": null,
+   "label_frames": 0,
+   "touch_frames": 0,
+   "placement_err": null,
+   "placement_median": null,
+   "placement_within_0.1": null,
+   "onsets": 0
+  },
+  "right_elbow": {
+   "precision": 0.0,
+   "recall": null,
+   "label_frames": 0,
+   "touch_frames": 130,
+   "placement_err": null,
+   "placement_median": null,
+   "placement_within_0.1": null,
+   "onsets": 0
+  },
+  "pelvis": {
+   "precision": 0.0,
+   "recall": null,
+   "label_frames": 0,
+   "touch_frames": 15,
+   "placement_err": null,
+   "placement_median": null,
+   "placement_within_0.1": null,
+   "onsets": 0
+  }
+ }
+}

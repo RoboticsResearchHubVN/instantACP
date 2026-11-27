@@ -1,0 +1,204 @@
+{
+ "ckpt": "logs/stage3_s0/last.pt",
+ "terrain_args": {
+  "instances": 16,
+  "seed": 0,
+  "pit": 1.0
+ },
+ "episodes_per_level": 8,
+ "success": 0.989,
+ "fell": 0.011,
+ "success_no_floor": 0.988,
+ "j_per_m": 150.8,
+ "per_type": {
+  "stairs_up": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 5.91,
+   "floor": 0.0,
+   "success_no_floor": 1.0,
+   "j_per_m": 127.0
+  },
+  "stairs_down": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 5.76,
+   "floor": 0.0,
+   "success_no_floor": 1.0,
+   "j_per_m": 88.9
+  },
+  "walled_stairs": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 5.93,
+   "floor": 0.0,
+   "success_no_floor": 1.0,
+   "j_per_m": 127.4
+  },
+  "platform": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 2.52,
+   "floor": 0.0,
+   "success_no_floor": 1.0,
+   "j_per_m": 147.4
+  },
+  "climb": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 1.88,
+   "floor": 0.0,
+   "success_no_floor": 1.0,
+   "j_per_m": 290.9
+  },
+  "gap": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 2.06,
+   "floor": 0.0,
+   "success_no_floor": 1.0,
+   "j_per_m": 131.2
+  },
+  "stepping_stones": {
+   "success": 0.9,
+   "fell": 0.1,
+   "reached": 0.9,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.88,
+    0.88,
+    0.88,
+    0.38
+   ],
+   "time_to_goal_s": 3.36,
+   "floor": 0.1,
+   "success_no_floor": 0.9,
+   "j_per_m": 156.7
+  },
+  "balance_beam": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 2.52,
+   "floor": 0.0,
+   "success_no_floor": 1.0,
+   "j_per_m": 140.0
+  },
+  "pallets": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 2.54,
+   "floor": 0.013,
+   "success_no_floor": 0.988,
+   "j_per_m": 148.5
+  }
+ }
+}

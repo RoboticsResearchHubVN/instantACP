@@ -1,0 +1,174 @@
+{
+ "ckpt": "logs/stage3_core_s1/last.pt",
+ "terrain_args": {
+  "instances": 16,
+  "seed": 0
+ },
+ "episodes_per_level": 4,
+ "success": 0.989,
+ "fell": 0.011,
+ "per_type": {
+  "stairs_up": {
+   "success": 0.95,
+   "fell": 0.05,
+   "reached": 0.95,
+   "success_per_level": [
+    1.0,
+    1.0,
+    0.75,
+    0.75,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 5.85
+  },
+  "stairs_down": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 3.9
+  },
+  "walled_stairs": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 6.15
+  },
+  "platform": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 2.21
+  },
+  "climb": {
+   "success": 0.975,
+   "fell": 0.025,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.75,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 1.53
+  },
+  "gap": {
+   "success": 0.975,
+   "fell": 0.025,
+   "reached": 0.975,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.75,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 2.03
+  },
+  "stepping_stones": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 3.34
+  },
+  "balance_beam": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 2.55
+  },
+  "pallets": {
+   "success": 1.0,
+   "fell": 0.0,
+   "reached": 1.0,
+   "success_per_level": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "time_to_goal_s": 2.66
+  }
+ }
+}

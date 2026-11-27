@@ -1,0 +1,189 @@
+{
+ "ckpt": "logs/original_60k_s1/ckpt_042814.pt",
+ "interface": "reference",
+ "eta_obs": 0.0,
+ "term_window": 0.0,
+ "norm_return": 0.6724,
+ "n_failed": 65,
+ "failed": [
+  "motions-locomotion/cfg0005_stand_2.0s_run_left_45_1.2s_run_forward_1.5s_right_90_2.6s_left_90_1.2s_right_45_0.9s_run_forward_1.2s_left_45_2.4s_left_45_0.5s_run_left_45_2.3s_left_45_2.4s_stand_2.0s",
+  "motions-locomotion/cfg0008_stand_2.0s_right_90_1.3s_forward_2.3s_run_left_90_2.7s_run_right_45_1.2s_left_45_2.4s_run_left_45_2.4s_left_45_1.8s_run_right_45_1.2s_stand_2.0s",
+  "motions-locomotion/cfg0009_stand_2.0s_right_90_0.6s_run_right_90_1.3s_run_forward_2.8s_run_right_90_1.5s_right_45_1.1s_stand_2.0s",
+  "motions-locomotion/cfg0019_stand_2.0s_right_90_0.8s_run_right_90_1.2s_run_left_45_1.9s_run_right_90_2.1s_run_left_45_2.3s_run_forward_1.3s_right_45_2.1s_left_90_2.1s_run_right_45_1.2s_run_left_90_1.2s_stand_2.0s",
+  "motions-locomotion/cfg0020_stand_2.0s_left_45_2.9s_forward_2.7s_left_45_2.5s_left_90_1.9s_left_90_1.0s_run_left_45_1.2s_stand_2.0s",
+  "motions-locomotion/cfg0048_stand_2.0s_forward_2.9s_run_right_45_2.2s_forward_1.3s_left_45_2.2s_right_45_2.8s_left_90_2.9s_run_left_45_2.0s_run_left_90_2.8s_run_left_90_1.2s_stand_2.0s",
+  "motions-locomotion/cfg0065_stand_2.0s_right_90_0.7s_right_90_1.3s_run_right_90_1.2s_right_45_2.4s_run_forward_1.7s_right_45_1.4s_right_90_2.6s_run_right_45_1.2s_run_left_90_2.8s_right_90_0.7s_stand_2.0s",
+  "motions-locomotion/cfg0075_stand_2.0s_right_90_1.1s_forward_0.5s_stand_2.0s",
+  "motions-locomotion/cfg0087_stand_2.0s_right_45_2.3s_right_90_1.0s_right_45_2.8s_stand_2.0s",
+  "motions-locomotion/cfg0096_stand_2.0s_right_90_2.7s_run_left_90_2.7s_left_45_2.1s_right_90_0.7s_right_45_1.4s_right_90_2.3s_run_forward_1.2s_run_forward_2.2s_stand_2.0s",
+  "motions-low-climb-76/forward_walk0.6s_step0.7s",
+  "motions-low-climb-76/forward_walk0.6s_step1.2s",
+  "motions-low-climb-76/forward_walk0.9s_step0.7s",
+  "motions-low-climb-76/forward_walk0.9s_step1.2s",
+  "motions-low-climb-76/forward_walk1.2s_step0.7s",
+  "motions-low-climb-76/forward_walk1.2s_step1.2s",
+  "motions-low-climb-76/forward_walk1.5s_step0.7s",
+  "motions-low-climb-76/forward_walk1.5s_step1.2s",
+  "motions-low-climb-76/left_45_walk0.6s_step0.7s",
+  "motions-low-climb-76/left_45_walk0.6s_step1.2s",
+  "motions-low-climb-76/left_45_walk0.9s_step0.7s",
+  "motions-low-climb-76/left_45_walk0.9s_step1.2s",
+  "motions-low-climb-76/left_45_walk1.2s_step0.7s",
+  "motions-low-climb-76/left_45_walk1.2s_step1.2s",
+  "motions-low-climb-76/left_45_walk1.5s_step0.7s",
+  "motions-low-climb-76/left_45_walk1.5s_step1.2s",
+  "motions-low-climb-76/left_90_walk0.6s_step0.7s",
+  "motions-low-climb-76/left_90_walk0.6s_step1.2s",
+  "motions-low-climb-76/left_90_walk0.9s_step0.7s",
+  "motions-low-climb-76/left_90_walk0.9s_step1.2s",
+  "motions-low-climb-76/left_90_walk1.2s_step0.7s",
+  "motions-low-climb-76/left_90_walk1.2s_step1.2s",
+  "motions-low-climb-76/left_90_walk1.5s_step0.7s",
+  "motions-low-climb-76/left_90_walk1.5s_step1.2s",
+  "motions-low-climb-76/right_45_walk0.6s_step0.7s",
+  "motions-low-climb-76/right_45_walk0.6s_step1.2s",
+  "motions-low-climb-76/right_45_walk0.9s_step0.7s",
+  "motions-low-climb-76/right_45_walk0.9s_step1.2s",
+  "motions-low-climb-76/right_45_walk1.2s_step0.7s",
+  "motions-low-climb-76/right_45_walk1.2s_step1.2s",
+  "motions-low-climb-76/right_45_walk1.5s_step0.7s",
+  "motions-low-climb-76/right_45_walk1.5s_step1.2s",
+  "motions-low-climb-76/right_90_walk0.6s_step0.7s",
+  "motions-low-climb-76/right_90_walk0.6s_step1.2s",
+  "motions-low-climb-76/right_90_walk0.9s_step0.7s",
+  "motions-low-climb-76/right_90_walk0.9s_step1.2s",
+  "motions-low-climb-76/right_90_walk1.2s_step0.7s",
+  "motions-low-climb-76/right_90_walk1.2s_step1.2s",
+  "motions-low-climb-76/right_90_walk1.5s_step0.7s",
+  "motions-low-climb-76/right_90_walk1.5s_step1.2s",
+  "motions-low-step/forward_walk0.5s_step0s",
+  "motions-low-step/forward_walk1.2s_step1.0s",
+  "motions-low-step/left_45_walk0.5s_step0s",
+  "motions-low-step/left_45_walk1.2s_step1.0s",
+  "motions-low-step/left_90_walk1.2s_step1.0s",
+  "motions-low-step/right_45_walk0.5s_step1.0s",
+  "motions-low-step/right_45_walk0.8s_step0s",
+  "motions-low-step/right_45_walk1.2s_step0s",
+  "motions-low-step/right_45_walk1.5s_step0s",
+  "motions-low-step/right_45_walk1.5s_step1.0s",
+  "motions-low-step/right_90_walk0.5s_step0s",
+  "motions-low-step/right_90_walk0.8s_step0s",
+  "motions-low-step/right_90_walk1.2s_step0s",
+  "motions-low-step/right_90_walk1.2s_step1.0s",
+  "motions-low-step/right_90_walk1.5s_step0s"
+ ],
+ "per_folder": {
+  "motions-high-climb-76": {
+   "norm_return": 0.8049,
+   "fail_rate": 0.0
+  },
+  "motions-high-step": {
+   "norm_return": 0.803,
+   "fail_rate": 0.0
+  },
+  "motions-locomotion": {
+   "norm_return": 0.7188,
+   "fail_rate": 0.1
+  },
+  "motions-low-climb-76": {
+   "norm_return": 0.2315,
+   "fail_rate": 1.0
+  },
+  "motions-low-step": {
+   "norm_return": 0.6698,
+   "fail_rate": 0.268
+  }
+ },
+ "contacts": {
+  "left_foot": {
+   "precision": 0.909,
+   "recall": 0.954,
+   "label_frames": 101798,
+   "touch_frames": 106775,
+   "placement_err": 0.296,
+   "placement_median": 0.126,
+   "placement_within_0.1": 0.385,
+   "onsets": 2466
+  },
+  "right_foot": {
+   "precision": 0.901,
+   "recall": 0.963,
+   "label_frames": 100281,
+   "touch_frames": 107188,
+   "placement_err": 0.275,
+   "placement_median": 0.141,
+   "placement_within_0.1": 0.352,
+   "onsets": 2515
+  },
+  "left_knee": {
+   "precision": 0.487,
+   "recall": 0.949,
+   "label_frames": 822,
+   "touch_frames": 1603,
+   "placement_err": 0.114,
+   "placement_median": 0.069,
+   "placement_within_0.1": 0.765,
+   "onsets": 34
+  },
+  "right_knee": {
+   "precision": 0.344,
+   "recall": 0.639,
+   "label_frames": 294,
+   "touch_frames": 547,
+   "placement_err": 0.111,
+   "placement_median": 0.106,
+   "placement_within_0.1": 0.364,
+   "onsets": 11
+  },
+  "left_hand": {
+   "precision": 0.975,
+   "recall": 0.901,
+   "label_frames": 5909,
+   "touch_frames": 5460,
+   "placement_err": 0.081,
+   "placement_median": 0.076,
+   "placement_within_0.1": 0.675,
+   "onsets": 80
+  },
+  "right_hand": {
+   "precision": 0.967,
+   "recall": 0.909,
+   "label_frames": 5804,
+   "touch_frames": 5453,
+   "placement_err": 0.111,
+   "placement_median": 0.096,
+   "placement_within_0.1": 0.515,
+   "onsets": 97
+  },
+  "left_elbow": {
+   "precision": 0.0,
+   "recall": null,
+   "label_frames": 0,
+   "touch_frames": 10,
+   "placement_err": null,
+   "placement_median": null,
+   "placement_within_0.1": null,
+   "onsets": 0
+  },
+  "right_elbow": {
+   "precision": 0.0,
+   "recall": null,
+   "label_frames": 0,
+   "touch_frames": 30,
+   "placement_err": null,
+   "placement_median": null,
+   "placement_within_0.1": null,
+   "onsets": 0
+  },
+  "pelvis": {
+   "precision": 0.0,
+   "recall": null,
+   "label_frames": 0,
+   "touch_frames": 6,
+   "placement_err": null,
+   "placement_median": null,
+   "placement_within_0.1": null,
+   "onsets": 0
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "ckpt": "logs/stage2_p1/ckpt_024000.pt",
+ "interface": "reference",
+ "eta_obs": 0.0,
+ "term_window": 0.0,
+ "norm_return": 0.6294,
+ "n_failed": 36,
+ "failed": [
+  "motions-high-climb-76/run_forward_1.0s_step0s",
+  "motions-high-climb-76/run_forward_1.2s_step0.8s",
+  "motions-high-climb-76/run_forward_1.2s_step0s",
+  "motions-high-climb-76/run_left_45_1.5s_step0.8s",
+  "motions-high-climb-76/run_left_45_1.5s_step0s",
+  "motions-high-climb-76/run_right_45_0.6s_step0s",
+  "motions-high-climb-76/run_right_45_1.0s_step0.8s",
+  "motions-high-climb-76/run_right_45_1.0s_step0s",
+  "motions-high-climb-76/run_right_90_1.5s_step0.8s",
+  "motions-high-step/run_forward_0.6s_step0.5s",
+  "motions-high-step/run_forward_0.6s_step1.0s",
+  "motions-high-step/run_forward_1.5s_step0s",
+  "motions-high-step/run_forward_1.5s_step1.0s",
+  "motions-high-step/run_right_45_1.2s_step1.0s",
+  "motions-high-step/run_right_90_0.6s_step0.5s",
+  "motions-high-step/run_right_90_0.6s_step1.0s",
+  "motions-high-step/run_right_90_1.2s_step0.5s",
+  "motions-high-step/run_right_90_1.2s_step1.0s",
+  "motions-high-step/run_right_90_1.5s_step0.5s",
+  "motions-high-step/run_right_90_1.5s_step1.0s",
+  "motions-low-climb-76/forward_walk0.6s_step0.7s",
+  "motions-low-climb-76/left_90_walk1.2s_step0.7s",
+  "motions-low-climb-76/left_90_walk1.2s_step1.2s",
+  "motions-low-climb-76/right_45_walk0.6s_step0.7s",
+  "motions-low-climb-76/right_45_walk0.6s_step1.2s",
+  "motions-low-climb-76/right_45_walk0.9s_step0.7s",
+  "motions-low-climb-76/right_45_walk0.9s_step1.2s",
+  "motions-low-climb-76/right_45_walk1.5s_step0.7s",
+  "motions-low-climb-76/right_45_walk1.5s_step1.2s",
+  "motions-low-climb-76/right_90_walk1.2s_step0.7s",
+  "motions-low-climb-76/right_90_walk1.2s_step1.2s",
+  "motions-low-step/forward_walk0.5s_step0s",
+  "motions-low-step/forward_walk0.8s_step0s",
+  "motions-low-step/right_45_walk1.2s_step1.0s",
+  "motions-low-step/right_90_walk0.8s_step0.5s",
+  "motions-low-step/right_90_walk0.8s_step1.0s"
+ ],
+ "per_folder": {
+  "motions-high-climb-76": {
+   "norm_return": 0.6129,
+   "fail_rate": 0.225
+  },
+  "motions-high-step": {
+   "norm_return": 0.6113,
+   "fail_rate": 0.183
+  },
+  "motions-locomotion": {
+   "norm_return": 0.6266,
+   "fail_rate": 0.0
+  },
+  "motions-low-climb-76": {
+   "norm_return": 0.642,
+   "fail_rate": 0.275
+  },
+  "motions-low-step": {
+   "norm_return": 0.6567,
+   "fail_rate": 0.089
+  }
+ },
+ "contacts": {
+  "left_foot": {
+   "precision": 0.807,
+   "recall": 0.933,
+   "label_frames": 113209,
+   "touch_frames": 130899,
+   "placement_err": 0.28,
+   "placement_median": 0.159,
+   "placement_within_0.1": 0.295,
+   "onsets": 2509
+  },
+  "right_foot": {
+   "precision": 0.807,
+   "recall": 0.938,
+   "label_frames": 112201,
+   "touch_frames": 130473,
+   "placement_err": 0.286,
+   "placement_median": 0.173,
+   "placement_within_0.1": 0.282,
+   "onsets": 2531
+  },
+  "left_knee": {
+   "precision": 0.718,
+   "recall": 0.911,
+   "label_frames": 3079,
+   "touch_frames": 3906,
+   "placement_err": 0.103,
+   "placement_median": 0.08,
+   "placement_within_0.1": 0.605,
+   "onsets": 86
+  },
+  "right_knee": {
+   "precision": 0.584,
+   "recall": 0.878,
+   "label_frames": 2002,
+   "touch_frames": 3010,
+   "placement_err": 0.11,
+   "placement_median": 0.117,
+   "placement_within_0.1": 0.31,
+   "onsets": 71
+  },
+  "left_hand": {
+   "precision": 0.941,
+   "recall": 0.79,
+   "label_frames": 6285,
+   "touch_frames": 5276,
+   "placement_err": 0.175,
+   "placement_median": 0.1,
+   "placement_within_0.1": 0.492,
+   "onsets": 120
+  },
+  "right_hand": {
+   "precision": 0.963,
+   "recall": 0.807,
+   "label_frames": 7565,
+   "touch_frames": 6343,
+   "placement_err": 0.119,
+   "placement_median": 0.059,
+   "placement_within_0.1": 0.639,
+   "onsets": 72
+  },
+  "left_elbow": {
+   "precision": 0.0,
+   "recall": null,
+   "label_frames": 0,
+   "touch_frames": 76,
+   "placement_err": null,
+   "placement_median": null,
+   "placement_within_0.1": null,
+   "onsets": 0
+  },
+  "right_elbow": {
+   "precision": 0.0,
+   "recall": null,
+   "label_frames": 0,
+   "touch_frames": 86,
+   "placement_err": null,
+   "placement_median": null,
+   "placement_within_0.1": null,
+   "onsets": 0
+  },
+  "pelvis": {
+   "precision": null,
+   "recall": null,
+   "label_frames": 0,
+   "touch_frames": 0,
+   "placement_err": null,
+   "placement_median": null,
+   "placement_within_0.1": null,
+   "onsets": 0
+  }
+ }
+}

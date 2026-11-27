@@ -1,0 +1,17 @@
+iteration,train_wall_h,norm_return,n_failed,feet_precision,feet_recall,feet_placement_median,failed
+500,0.0477,0.7970,15,0.909;0.906,0.969;0.964,0.094;0.098,motions-low-climb-76/forward_walk1.2s_step0.7s|motions-low-climb-76/forward_walk1.2s_step1.2s|motions-low-climb-76/left_45_walk0.9s_step0.7s|motions-low-climb-76/left_45_walk0.9s_step1.2s|motions-low-climb-76/left_45_walk1.2s_step0.7s|motions-low-climb-76/left_45_walk1.2s_step1.2s|motions-low-climb-76/left_45_walk1.5s_step0.7s|motions-low-climb-76/left_90_walk0.6s_step0.7s|motions-low-climb-76/left_90_walk1.2s_step0.7s|motions-low-climb-76/left_90_walk1.2s_step1.2s|motions-low-climb-76/left_90_walk1.5s_step1.2s|motions-low-climb-76/right_90_walk0.6s_step0.7s|motions-low-climb-76/right_90_walk0.6s_step1.2s|motions-low-climb-76/right_90_walk1.5s_step0.7s|motions-low-climb-76/right_90_walk1.5s_step1.2s
+1000,0.0938,0.8416,0,0.912;0.915,0.977;0.973,0.092;0.093,
+1500,0.1398,0.8494,0,0.916;0.921,0.978;0.974,0.092;0.093,
+2000,0.1857,0.8536,0,0.921;0.923,0.979;0.977,0.087;0.094,
+2500,0.2317,0.8589,0,0.921;0.923,0.980;0.977,0.090;0.093,
+3000,0.2777,0.8637,0,0.922;0.925,0.981;0.977,0.088;0.091,
+3500,0.3237,0.8642,0,0.924;0.925,0.983;0.978,0.084;0.094,
+4000,0.3697,0.8653,1,0.924;0.927,0.983;0.978,0.084;0.090,motions-high-climb-76/run_right_90_1.2s_step0s
+4500,0.4156,0.8687,0,0.927;0.927,0.983;0.981,0.088;0.090,
+5000,0.4615,0.8682,0,0.928;0.926,0.981;0.982,0.087;0.088,
+5500,0.5074,0.8727,0,0.932;0.930,0.983;0.982,0.085;0.089,
+6000,0.5534,0.8717,0,0.929;0.928,0.983;0.982,0.089;0.094,
+6500,0.5993,0.8724,0,0.931;0.927,0.983;0.982,0.087;0.097,
+7000,0.6452,0.8736,0,0.930;0.926,0.983;0.983,0.087;0.091,
+7500,0.6912,0.8747,0,0.931;0.927,0.983;0.982,0.090;0.093,
+8000,0.7370,0.8737,1,0.931;0.928,0.984;0.981,0.085;0.091,motions-low-step/right_90_walk0.5s_step0s
