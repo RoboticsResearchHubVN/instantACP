@@ -9,7 +9,7 @@ Attention-based contact planning for the Unitree G1, trained through one differe
 3. **Goal reaching.** The robot reaches goals across 9 procedural terrain types at 10 levels, using contacts that the planner
    proposes.
 
-instantACP is built on [Acp_supermimic_vibed](https://github.com/Quangvuisme/Acp_supermimic_vibed) by **Vu Dinh Quang**.
+instantACP is built on the ACP implementation of **Vu Dinh Quang**.
 He designed the contact planner and tracker, the box-terrain data pipeline, the three stages and the evaluation used
 here. instantACP changes how the stages are trained, makes Stage 2 and 3 stable on a 32 GB GPU, and fixes a shortcut in
 goal reaching. Every change is listed in [What instantACP changes](#what-instantacp-changes).
@@ -140,7 +140,7 @@ Per-checkpoint and per-terrain results of the release runs and of the core recip
 ## What instantACP changes
 
 The task, observations, contact targets, height scans, paper rewards and terminations are those of
-Acp_supermimic_vibed, except where marked **behaviour** below. Network sizes are unchanged.
+Vu Dinh Quang's implementation, except where marked **behaviour** below. Network sizes are unchanged.
 
 **Stage 1**
 
@@ -247,12 +247,12 @@ uv run python -m instantacp.render traj.npz out.mp4 --per_folder 2
 ## Acknowledgements
 
 The method is that of *Humanoid Mobility via Attention-based Contacts* (He, Wen, Zhang et al.): the contact tracker, the
-attention-based contact planner, the three training stages and the goal-reaching terrain suite. Thanks to Vu Dinh Quang for Acp_supermimic_vibed, on which all of this is built, and to Chong Zhang for
+attention-based contact planner, the three training stages and the goal-reaching terrain suite. Thanks to Vu Dinh Quang for his ACP implementation, on which all of this is built, and to Chong Zhang for
 [supermimic_vibed](https://github.com/zita-ch/supermimic_vibed), an unofficial reimplementation of SuperMimic. Parts of
 the training loop are adapted from [BlinkMimic](https://github.com/fuyichen0725/blinkmimic) by Fuyi Chen. The clips
 come from [PHP parkour](https://github.com/amazon-far/php_parkour).
 
 ## License
 
-MIT. Code derived from Acp_supermimic_vibed, supermimic_vibed and BlinkMimic keeps their MIT notices; see
+MIT. Code derived from Vu Dinh Quang's ACP implementation, supermimic_vibed and BlinkMimic keeps their MIT notices; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

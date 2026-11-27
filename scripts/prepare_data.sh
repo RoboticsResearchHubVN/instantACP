@@ -1,5 +1,5 @@
 #!/bin/bash
-# Contact labels, refined clips and their labels (the data pipeline of Acp_supermimic_vibed):
+# Contact labels, refined clips and their labels (the data pipeline of the upstream ACP implementation):
 #   data/php_parkour -> data/php_parkour_contacts -> data/php_parkour_refined -> data/php_parkour_refined_contacts
 set -euo pipefail
 cd "$(dirname "$0")/.."

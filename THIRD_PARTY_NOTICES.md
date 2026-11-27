@@ -1,15 +1,14 @@
 # Third-party notices
 
-## Acp_supermimic_vibed
+## ACP implementation by Vu Dinh Quang
 
-instantACP started from [Acp_supermimic_vibed](https://github.com/Quangvuisme/Acp_supermimic_vibed) by Vu Dinh
-Quang: the attention-based contact planner and contact tracker for the G1 on box terrain (mjlab). `src/instantacp/`
-and `tools/urdf_to_mjcf.py` are derived from it. That repository is distributed under the MIT License of
+instantACP started from the ACP implementation of Vu Dinh Quang: the attention-based contact planner and contact tracker for the G1 on box terrain (mjlab). `src/instantacp/`
+and `tools/urdf_to_mjcf.py` are derived from it. That code is distributed under the MIT License of
 supermimic_vibed, reproduced in the next section.
 
 ## supermimic_vibed
 
-Acp_supermimic_vibed, and through it instantACP, builds on [supermimic_vibed](https://github.com/zita-ch/supermimic_vibed),
+That implementation, and through it instantACP, builds on [supermimic_vibed](https://github.com/zita-ch/supermimic_vibed),
 an unofficial reimplementation of SuperMimic by Chong Zhang. Portions are used under its MIT License, reproduced
 below as that license requires.
 

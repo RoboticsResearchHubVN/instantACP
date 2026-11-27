@@ -1,5 +1,5 @@
 #!/bin/bash
-# Stage 1 protocol of Acp_supermimic_vibed's best run (acp_stage1_ft, ckpt 4000: 0.835 / 4 failed): 30,000 iterations on the
+# Original Stage 1 recipe and protocol of the upstream ACP implementation's best run (acp_stage1_ft, ckpt 4000: 0.835 / 4 failed): 30,000 iterations on the
 # published clips (default --target_min_steps 10), then a fine-tune on the refined clips with --target_min_steps 4 from that
 # run's last.pt, with a checkpoint every 500 iterations (later checkpoints get worse, so the fine-tune is evaluated finely).
 # Usage: bash scripts/stage1_protocol.sh <name> <seed> [training flags...]   -> logs/<name>_p1, logs/<name>_ft
