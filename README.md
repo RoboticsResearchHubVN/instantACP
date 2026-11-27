@@ -62,6 +62,17 @@ The solid robot is the policy and the translucent blue robot is the reference.</
 <p align="center"><em>Stage 2: the tracker follows the contacts that the planner predicts from the height scan, not the clip's own
 labels, so it moves differently from the reference.</em></p>
 
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="figures/stage1_climb.gif" width="100%" alt="Stage 1: high climbs onto boxes"><br><em>Stage 1: high climbs onto boxes, following the clip's contacts</em></td>
+    <td align="center" width="50%"><img src="figures/stage3_planner_clips.gif" width="100%" alt="Stage 3: parkour clips through the planner"><br><em>Stage 3: parkour clips with the planner's contacts</em></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="figures/stage3_stairs_climb.gif" width="100%" alt="Stage 3: stairs down at the hardest level, then a climb"><br><em>Stage 3: stairs down (hardest level), then a climb</em></td>
+    <td align="center"><img src="figures/stage3_level5.gif" width="100%" alt="Stage 3: stepping stones, balance beam and pallets over 1 m pits"><br><em>Stage 3: stepping stones, balance beam and pallets over 1 m pits (level 5)</em></td>
+  </tr>
+</table>
+
 The full videos below play in the browser when you click them.
 
 | Video | What it shows |
