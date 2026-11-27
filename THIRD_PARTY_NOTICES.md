@@ -36,9 +36,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## InstantTrack
+
+The training-loop changes of instantACP come from [InstantTrack](https://github.com/Huy-Quang-Dao/instantTrack)
+(MIT License).
+
 ## BlinkMimic
 
-Parts of the instantACP training loop (Muon optimizer, fused rotation products, policy EMA) are adapted from
+Parts of the InstantTrack training loop used here (Muon optimizer, fused rotation products) include code from
 [BlinkMimic](https://github.com/fuyichen0725/blinkmimic) by Fuyi Chen, used under its MIT License:
 
 ```

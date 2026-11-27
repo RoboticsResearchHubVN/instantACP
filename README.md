@@ -15,9 +15,9 @@ here. instantACP changes how the stages are trained, makes Stage 2 and 3 stable 
 goal reaching. Every change is listed in [What instantACP changes](#what-instantacp-changes).
 
 <p align="center">
-  <img src="figures/stage3_goal_reaching.gif" width="80%" alt="Stage 3: the G1 reaches goals on the hardest level of stairs, platform, climb, gap, balance beam and pallets">
+  <img src="figures/stage3_goal_reaching.webp" width="80%" alt="Stage 3: the G1 reaches goals on the hardest level of platform, climb, gap, balance beam and pallets">
 </p>
-<p align="center"><em>Stage 3, hardest level: stairs up, platform, climb, gap, balance beam and pallets. The green disc is the goal.</em></p>
+<p align="center"><em>Stage 3, hardest level: platform, climb, gap, balance beam and pallets. The green disc is the goal.</em></p>
 
 ## Contents
 
@@ -51,25 +51,25 @@ The whole pipeline (Stage 1 seed 0, then Stages 2 and 3) takes about 22 h of tra
 ## Videos
 
 <p align="center">
-  <img src="figures/stage1_comparison.gif" width="90%" alt="Stage 1: instantACP climbs onto the box, the original recipe fails the same clip">
+  <img src="figures/stage1_comparison.webp" width="90%" alt="Stage 1: instantACP climbs onto the box, the original recipe fails the same clip">
 </p>
 <p align="center"><em>Stage 1 on the same low-climb clip: instantACP after 3.5 h (left) and the original recipe at its best checkpoint (right).
 The solid robot is the policy and the translucent blue robot is the reference.</em></p>
 
 <p align="center">
-  <img src="figures/stage2_planner_targets.gif" width="60%" alt="Stage 2: the tracker follows contacts predicted by the planner">
+  <img src="figures/stage2_planner_targets.webp" width="60%" alt="Stage 2: the tracker follows contacts predicted by the planner">
 </p>
 <p align="center"><em>Stage 2: the tracker follows the contacts that the planner predicts from the height scan, not the clip's own
 labels, so it moves differently from the reference.</em></p>
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="figures/stage1_climb.gif" width="100%" alt="Stage 1: high climbs onto boxes"><br><em>Stage 1: high climbs onto boxes, following the clip's contacts</em></td>
-    <td align="center" width="50%"><img src="figures/stage3_planner_clips.gif" width="100%" alt="Stage 3: parkour clips through the planner"><br><em>Stage 3: parkour clips with the planner's contacts</em></td>
+    <td align="center" width="50%"><img src="figures/stage1_climb.webp" width="100%" alt="Stage 1: high climbs onto boxes"><br><em>Stage 1: high climbs onto boxes, following the clip's contacts</em></td>
+    <td align="center" width="50%"><img src="figures/stage3_planner_clips.webp" width="100%" alt="Stage 3: parkour clips through the planner"><br><em>Stage 3: parkour clips with the planner's contacts</em></td>
   </tr>
   <tr>
-    <td align="center"><img src="figures/stage3_stairs_climb.gif" width="100%" alt="Stage 3: stairs down at the hardest level, then a climb"><br><em>Stage 3: stairs down (hardest level), then a climb</em></td>
-    <td align="center"><img src="figures/stage3_level5.gif" width="100%" alt="Stage 3: stepping stones, balance beam and pallets over 1 m pits"><br><em>Stage 3: stepping stones, balance beam and pallets over 1 m pits (level 5)</em></td>
+    <td align="center"><img src="figures/stage3_stairs_climb.webp" width="100%" alt="Stage 3: stairs down at the hardest level, then a climb"><br><em>Stage 3: stairs down (hardest level), then a climb</em></td>
+    <td align="center"><img src="figures/stage3_level5.webp" width="100%" alt="Stage 3: stepping stones, balance beam and pallets over 1 m pits"><br><em>Stage 3: stepping stones, balance beam and pallets over 1 m pits (level 5)</em></td>
   </tr>
 </table>
 
@@ -80,7 +80,7 @@ The full videos below play in the browser when you click them.
 | [`media/stage1_instantacp_seed0.mp4`](media/stage1_instantacp_seed0.mp4) | Stage 1, seed 0, final checkpoint, on high and low climbs, high and low steps, and locomotion. The solid robot is the policy, the translucent blue robot is the reference, and the colored spheres are the commanded contacts (feet red / blue, knees orange, hands green, elbows purple, pelvis yellow). |
 | [`media/stage1_original_recipe_best.mp4`](media/stage1_original_recipe_best.mp4) | The same clips with the original recipe at its best checkpoint (60k-iteration run, seed 1), for comparison. |
 | [`media/stage2_planner_targets.mp4`](media/stage2_planner_targets.mp4) | Stage 2, final checkpoint. The tracker follows contacts predicted by the planner instead of the clip's labels. |
-| [`media/stage3_goal_reaching.mp4`](media/stage3_goal_reaching.mp4) | Stage 3, seed 0, goal reaching on the procedural terrains at the hardest and a middle level: stairs up and down, walled stairs, platform, climb, gap, stepping stones, balance beam and pallets. Gap, stepping stones, balance beam and pallets are surrounded by 1 m pits. The hardest stepping-stones episode is left out (see [Known limitations](#known-limitations)). |
+| [`media/stage3_goal_reaching.mp4`](media/stage3_goal_reaching.mp4) | Stage 3, seed 0, goal-reaching highlights: stairs down, platform, climb, gap, balance beam and pallets at the hardest level, then stairs up and down, platform, climb, gap, stepping stones, balance beam and pallets at level 5. Gap, stepping stones, balance beam and pallets stand over 1 m pits. |
 | [`media/stage3_core_planner_clips.mp4`](media/stage3_core_planner_clips.mp4) | Stage 3 tracker following planner contacts on the parkour clips. This is the core Stage 3 recipe (`--twin_vfs --ref_contact_frac 0.25`), before the terrain and style changes. |
 
 ## Stage 1: contact tracker
@@ -168,7 +168,9 @@ Per-checkpoint and per-terrain results of the release runs and of the core recip
 ## What instantACP changes
 
 The task, observations, contact targets, height scans, paper rewards and terminations are those of
-Vu Dinh Quang's implementation, except where marked **behaviour** below. Network sizes are unchanged.
+Vu Dinh Quang's implementation, except where marked **behaviour** below. Network sizes are unchanged. The
+training-loop changes (policy EMA, fused optimizer and rotations, Muon, curriculum sampling) come from
+[InstantTrack](https://github.com/Huy-Quang-Dao/instantTrack).
 
 **Stage 1**
 
@@ -275,12 +277,12 @@ uv run python -m instantacp.render traj.npz out.mp4 --per_folder 2
 ## Acknowledgements
 
 The method is that of *Humanoid Mobility via Attention-based Contacts* (He, Wen, Zhang et al.): the contact tracker, the
-attention-based contact planner, the three training stages and the goal-reaching terrain suite. Thanks to Vu Dinh Quang for his ACP implementation, on which all of this is built, and to Chong Zhang for
-[supermimic_vibed](https://github.com/zita-ch/supermimic_vibed), an unofficial reimplementation of SuperMimic. Parts of
-the training loop are adapted from [BlinkMimic](https://github.com/fuyichen0725/blinkmimic) by Fuyi Chen. The clips
-come from [PHP parkour](https://github.com/amazon-far/php_parkour).
+attention-based contact planner, the three training stages and the goal-reaching terrain suite. Thanks to Vu Dinh Quang for his ACP implementation, on which all of this is built, and to
+[InstantTrack](https://github.com/Huy-Quang-Dao/instantTrack), whose fast training loop instantACP brings to contact
+planning. Thanks also to Chong Zhang for [supermimic_vibed](https://github.com/zita-ch/supermimic_vibed), an unofficial
+reimplementation of SuperMimic. The clips come from [PHP parkour](https://github.com/amazon-far/php_parkour).
 
 ## License
 
-MIT. Code derived from Vu Dinh Quang's ACP implementation, supermimic_vibed and BlinkMimic keeps their MIT notices; see
+MIT. Code derived from other projects keeps their MIT notices; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
