@@ -14,11 +14,6 @@ He designed the contact planner and tracker, the box-terrain data pipeline, the 
 here. instantACP changes how the stages are trained, makes Stage 2 and 3 stable on a 32 GB GPU, and fixes a shortcut in
 goal reaching. Every change is listed in [What instantACP changes](#what-instantacp-changes).
 
-<p align="center">
-  <img src="figures/stage3_goal_reaching.webp" width="80%" alt="Stage 3: the G1 reaches goals on the hardest level of platform, climb, gap, balance beam and pallets">
-</p>
-<p align="center"><em>Stage 3, hardest level: platform, climb, gap, balance beam and pallets. The green disc is the goal.</em></p>
-
 ## Contents
 
 - [Results at a glance](#results-at-a-glance)
