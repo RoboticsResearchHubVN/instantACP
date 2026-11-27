@@ -14,6 +14,11 @@ He designed the contact planner and tracker, the box-terrain data pipeline, the 
 here. instantACP changes how the stages are trained, makes Stage 2 and 3 stable on a 32 GB GPU, and fixes a shortcut in
 goal reaching. Every change is listed in [What instantACP changes](#what-instantacp-changes).
 
+<p align="center">
+  <img src="figures/stage3_goal_reaching.gif" width="80%" alt="Stage 3: the G1 reaches goals on the hardest level of stairs, platform, climb, gap, balance beam and pallets">
+</p>
+<p align="center"><em>Stage 3, hardest level: stairs up, platform, climb, gap, balance beam and pallets. The green disc is the goal.</em></p>
+
 ## Contents
 
 - [Results at a glance](#results-at-a-glance)
@@ -45,14 +50,26 @@ The whole pipeline (Stage 1 seed 0, then Stages 2 and 3) takes about 22 h of tra
 
 ## Videos
 
-GitHub plays these files in the browser when you click them.
+<p align="center">
+  <img src="figures/stage1_comparison.gif" width="90%" alt="Stage 1: instantACP climbs onto the box, the original recipe fails the same clip">
+</p>
+<p align="center"><em>Stage 1 on the same low-climb clip: instantACP after 3.5 h (left) and the original recipe at its best checkpoint (right).
+The solid robot is the policy and the translucent blue robot is the reference.</em></p>
+
+<p align="center">
+  <img src="figures/stage2_planner_targets.gif" width="60%" alt="Stage 2: the tracker follows contacts predicted by the planner">
+</p>
+<p align="center"><em>Stage 2: the tracker follows the contacts that the planner predicts from the height scan, not the clip's own
+labels, so it moves differently from the reference.</em></p>
+
+The full videos below play in the browser when you click them.
 
 | Video | What it shows |
 |---|---|
 | [`media/stage1_instantacp_seed0.mp4`](media/stage1_instantacp_seed0.mp4) | Stage 1, seed 0, final checkpoint, on high and low climbs, high and low steps, and locomotion. The solid robot is the policy, the translucent blue robot is the reference, and the colored spheres are the commanded contacts (feet red / blue, knees orange, hands green, elbows purple, pelvis yellow). |
 | [`media/stage1_original_recipe_best.mp4`](media/stage1_original_recipe_best.mp4) | The same clips with the original recipe at its best checkpoint (60k-iteration run, seed 1), for comparison. |
 | [`media/stage2_planner_targets.mp4`](media/stage2_planner_targets.mp4) | Stage 2, final checkpoint. The tracker follows contacts predicted by the planner instead of the clip's labels. |
-| [`media/stage3_goal_reaching.mp4`](media/stage3_goal_reaching.mp4) | Stage 3, seed 0, goal reaching on the procedural terrains at a middle and the hardest level: stairs up and down, walled stairs, platform, climb, gap, stepping stones, balance beam and pallets. Gap, stepping stones, balance beam and pallets are surrounded by 1 m pits. |
+| [`media/stage3_goal_reaching.mp4`](media/stage3_goal_reaching.mp4) | Stage 3, seed 0, goal reaching on the procedural terrains at the hardest and a middle level: stairs up and down, walled stairs, platform, climb, gap, stepping stones, balance beam and pallets. Gap, stepping stones, balance beam and pallets are surrounded by 1 m pits. The hardest stepping-stones episode is left out (see [Known limitations](#known-limitations)). |
 | [`media/stage3_core_planner_clips.mp4`](media/stage3_core_planner_clips.mp4) | Stage 3 tracker following planner contacts on the parkour clips. This is the core Stage 3 recipe (`--twin_vfs --ref_contact_frac 0.25`), before the terrain and style changes. |
 
 ## Stage 1: contact tracker
